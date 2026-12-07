@@ -90,7 +90,6 @@ body {
 /* =========================================
    03. CABEÇALHO
 ========================================= */
-
 .page-intro {
   display: grid;
 
@@ -125,7 +124,7 @@ body {
 
 .logo img {
   display: block;
-  width: 130px;
+  width: 100px;
   height: auto;
 }
 
@@ -139,15 +138,14 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-
-  gap: clamp(25px, 4vw, 75px);
-
+  gap: 100px;
+  padding-left: 100px;
 }
 
 .menu a {
   font-family: "Raleway", sans-serif;
-  font-size: clamp(18px, 1.6vw, 27px);
-  font-weight: 400;
+  font-size: 30px;
+  font-weight: 500;
 
   color: #000000;
   text-decoration: none;
@@ -179,12 +177,12 @@ body {
 }
 
 .perfil svg {
-  width: 42px;
-  height: 42px;
+  width: 80px;
+  height: auto;
 }
 
 .perfil:hover {
-  color: var(--blue);
+  color: var(--azulClaro);
   transform: scale(1.08);
 }
 

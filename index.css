@@ -85,7 +85,7 @@ main {
 
 .logo img {
   display: block;
-  width: 140px;
+  width: 100px;
   height: auto;
 }
 
@@ -99,8 +99,8 @@ main {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 160px;
-  padding-left: 150px;
+  gap: 100px;
+  padding-left: 100px;
 }
 
 .menu a {
@@ -146,6 +146,7 @@ main {
   color: var(--azulClaro);
   transform: scale(1.08);
 }
+
 
 
 /* ==================================================
@@ -1856,7 +1857,7 @@ main {
 
   .page-intro {
     grid-template-columns: 120px minmax(0, 1fr) 45px;
-    padding: 22px 5% 30px;
+    padding: 20px 5% 20px;
     column-gap: 20px;
   }
 
