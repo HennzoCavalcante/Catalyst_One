@@ -40,3 +40,60 @@ document.addEventListener("DOMContentLoaded", function () {
   }, 5000);
 
 });
+
+// MENU HAMBÚRGUER
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  const menuToggle = document.getElementById("menuToggle");
+  const menuPrincipal = document.getElementById("menuPrincipal");
+
+  if (!menuToggle || !menuPrincipal) return;
+
+  function fecharMenu() {
+    menuToggle.classList.remove("active");
+    menuPrincipal.classList.remove("active");
+
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Abrir menu");
+  }
+
+  menuToggle.addEventListener("click", () => {
+
+    const menuAberto = menuPrincipal.classList.toggle("active");
+
+    menuToggle.classList.toggle("active", menuAberto);
+
+    menuToggle.setAttribute("aria-expanded", menuAberto);
+    menuToggle.setAttribute(
+      "aria-label",
+      menuAberto ? "Fechar menu" : "Abrir menu"
+    );
+
+  });
+
+  // Fecha ao clicar em um link
+  menuPrincipal.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", fecharMenu);
+  });
+
+  // Fecha ao clicar fora do menu
+  document.addEventListener("click", (event) => {
+
+    if (
+      !menuPrincipal.contains(event.target) &&
+      !menuToggle.contains(event.target)
+    ) {
+      fecharMenu();
+    }
+
+  });
+
+  // Fecha ao pressionar ESC
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      fecharMenu();
+    }
+  });
+
+});
