@@ -47,20 +47,36 @@ main {
    02. CABEÇALHO E MENU
 ================================================== */
 
+/* =========================================
+   03. CABEÇALHO
+========================================= */
+
 .page-intro {
   display: grid;
-  grid-template-columns: 160px minmax(0, 1fr) 60px;
-  grid-template-areas: "logo menu perfil";
+
+  grid-template-columns: 160px minmax(0, 1fr) minmax(0, 1fr) 60px;
+
+  grid-template-areas:
+    "logo menu menu perfil"
+    "intro intro note note";
+
   align-items: center;
 
   width: 100%;
   max-width: 1600px;
 
   margin: 0 auto;
-  padding: 30px 5% 45px;
 
   column-gap: 35px;
+  row-gap: 60px;
+
+  padding-top: 35px;
+  padding-bottom: 65px;
 }
+
+/* =========================================
+   04. LOGO
+========================================= */
 
 .logo {
   grid-area: logo;
@@ -69,9 +85,13 @@ main {
 
 .logo img {
   display: block;
-  width: 130px;
+  width: 140px;
   height: auto;
 }
+
+/* =========================================
+   05. MENU
+========================================= */
 
 .menu {
   grid-area: menu;
@@ -79,22 +99,31 @@ main {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: clamp(25px, 4vw, 75px);
+  gap: 160px;
+  padding-left: 150px;
 }
 
 .menu a {
-  font-size: clamp(18px, 1.6vw, 27px);
-  font-weight: 400;
-  color: var(--preto);
+  font-family: "Raleway", sans-serif;
+  font-size: 30px;
+  font-weight: 500;
+
+  color: #000000;
   text-decoration: none;
+
   white-space: nowrap;
+
   transition: color 0.3s ease;
 }
 
 .menu a:hover {
-  color: var(--azul);
+  color: var(--blue);
   text-decoration: underline;
 }
+
+/* =========================================
+   06. PERFIL
+========================================= */
 
 .perfil {
   grid-area: perfil;
@@ -103,17 +132,18 @@ main {
   justify-content: center;
   align-items: center;
 
-  color: var(--azulEscuro);
+  color: var(--navy);
+
   transition: 0.3s ease;
 }
 
 .perfil svg {
-  width: 42px;
-  height: 42px;
+  width: 80px;
+  height: auto;
 }
 
 .perfil:hover {
-  color: var(--azul);
+  color: var(--azulClaro);
   transform: scale(1.08);
 }
 
