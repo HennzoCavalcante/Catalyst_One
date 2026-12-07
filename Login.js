@@ -100,7 +100,7 @@ document.addEventListener("DOMContentLoaded", () => {
         alert("Tudo certo! Seu login foi realizado com sucesso. Seja bem-vindo(a) à Catalyst One!");
 
         // REDIRECIONAR PARA A PÁGINA INICIAL
-        window.location.replace("./Inicio.html");
+        window.location.replace("./index.html");
 
     });
 
