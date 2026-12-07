@@ -1809,3 +1809,351 @@ main {
     margin-top: 90px;
   }
 }
+
+/* ==========================================
+   TABLET HORIZONTAL - 1340 x 800
+========================================== */
+
+@media (min-width: 1101px) and (max-width: 1400px) {
+
+  /* CONFIGURAÇÕES GERAIS */
+
+  .espaco_lateral {
+    width: 88%;
+    max-width: 1200px;
+  }
+
+  /* CABEÇALHO */
+
+  .page-intro {
+    grid-template-columns: 120px minmax(0, 1fr) 45px;
+    padding: 22px 5% 30px;
+    column-gap: 20px;
+  }
+
+  .logo img {
+    width: 105px;
+  }
+
+  .menu {
+    gap: clamp(25px, 3vw, 45px);
+  }
+
+  .menu a {
+    font-size: 18px;
+  }
+
+  .perfil svg {
+    width: 35px;
+    height: 35px;
+  }
+
+  /* BANNER */
+
+  #banner {
+    margin-bottom: 125px;
+  }
+
+  .carousel {
+    height: 560px;
+  }
+
+  .slide {
+    background-size: cover;
+    background-position: center;
+  }
+
+  #banner-titulo,
+  #banner-texto,
+  #banner-botao {
+    margin-left: 10%;
+  }
+
+  #banner-titulo span,
+  #banner-titulo p {
+    font-size: 58px;
+    margin-right: 12px;
+  }
+
+  #banner-titulo #linha1 p,
+  #banner-titulo #linha1 span {
+    margin-top: 90px;
+  }
+
+  #banner-texto,
+  #banner-botao {
+    margin-top: 38px;
+  }
+
+  #banner-texto p {
+    font-size: 19px;
+    line-height: 1.5;
+  }
+
+  #banner-botao button {
+    font-size: 19px;
+    padding: 17px 25px;
+  }
+
+  .seta {
+    width: 42px;
+    height: 42px;
+  }
+
+  /* CARDS INICIAIS */
+
+  #cards {
+    margin-bottom: 145px;
+  }
+
+  #carta {
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .card {
+    width: calc(33.333% - 17px);
+    height: 320px;
+    padding: 30px 20px;
+    border-radius: 25px;
+  }
+
+  .card svg,
+  .card img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 25px;
+  }
+
+  .card-titulo {
+    font-size: 23px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .card-texto {
+    font-size: 17px;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  .faixa-azul {
+    height: 190px;
+  }
+
+  /* FUNDAMENTOS */
+
+  #secao-basicos {
+    min-height: 520px;
+    margin-bottom: 145px;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .conteudo-basicos {
+    width: 55%;
+    margin-left: 5%;
+  }
+
+  .conteudo-basicos h1 {
+    font-size: 68px;
+    margin-bottom: 25px;
+  }
+
+  .descricao-basicos {
+    font-size: 20px;
+    line-height: 1.4;
+  }
+
+  .lista-basicos p {
+    font-size: 18px;
+  }
+
+  .botao-basicos {
+    font-size: 19px;
+    margin-top: 45px;
+  }
+
+  /* QUIZZES */
+
+  #quizzes {
+    margin-bottom: 145px;
+  }
+
+  #quizzes h1 {
+    font-size: 42px;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  #card-conhecimento {
+    min-height: 430px;
+    padding: 35px;
+    gap: 25px;
+    border-radius: 30px;
+  }
+
+  #frase-lado {
+    width: 23%;
+    flex-shrink: 0;
+    font-size: 22px;
+    line-height: 1.5;
+  }
+
+  #cards-quiz {
+    width: 77%;
+    gap: 22px;
+  }
+
+  .card-quiz {
+    width: calc(50% - 11px);
+    min-width: 0;
+  }
+
+  .parte-azul,
+  .parte-branca {
+    width: 100%;
+  }
+
+  .parte-azul {
+    height: 135px;
+  }
+
+  .parte-azul img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .parte-branca {
+    height: 235px;
+    min-height: 235px;
+    padding: 18px;
+  }
+
+  .parte-branca h2 {
+    font-size: 25px;
+  }
+
+  .parte-branca p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+  }
+
+  .parte-branca p br {
+    display: none;
+  }
+
+  .parte-branca button {
+    font-size: 15px;
+    padding: 12px;
+  }
+
+  /* CONTATO */
+
+  #contato {
+    padding: 0 6%;
+  }
+
+  #card-contato {
+    max-width: 1050px;
+    padding: 55px 30px;
+  }
+
+  #card-contato h1 {
+    font-size: 48px;
+  }
+
+  #card-contato p {
+    font-size: 23px;
+    padding: 35px 0 45px;
+    line-height: 1.5;
+  }
+
+  #card-contato button {
+    font-size: 21px;
+    padding: 13px 45px;
+  }
+
+  /* RODAPÉ */
+
+  .site-footer {
+    margin-top: 140px;
+    padding: 55px 6% 20px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr 0.8fr 1.2fr;
+    gap: 35px;
+  }
+
+  .footer-brand {
+    min-height: 220px;
+  }
+
+  .footer-brand img {
+    width: 220px;
+  }
+
+  .footer-navigation h3,
+  .footer-contact h3 {
+    font-size: 22px;
+  }
+
+  .footer-navigation a,
+  .contact-item span,
+  .contact-item a {
+    font-size: 16px;
+  }
+
+  .contact-item {
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+
+  .contact-item svg {
+    width: 30px;
+    height: 30px;
+  }
+
+  .footer-social svg {
+    width: 35px;
+    height: 35px;
+  }
+
+  .footer-bottom p {
+    font-size: 16px;
+  }
+}
+
+/* AJUSTE PARA ALTURA DE 800PX */
+
+@media (min-width: 1101px) and
+       (max-width: 1400px) and
+       (max-height: 850px) {
+
+  .carousel {
+    height: 530px;
+  }
+
+  #banner {
+    margin-bottom: 110px;
+  }
+
+  #cards {
+    margin-bottom: 130px;
+  }
+
+  #secao-basicos {
+    min-height: 490px;
+    margin-bottom: 130px;
+  }
+
+  #card-conhecimento {
+    min-height: 400px;
+  }
+
+  .site-footer {
+    margin-top: 120px;
+  }
+}
