@@ -158,7 +158,7 @@ main {
 }
 
 #banner1 {
-  background-image: url("./Img/Group\ 776.jpg");
+  background-image: url("./Img/Group\ 776.svg");
 }
 
 #banner2 {
@@ -394,7 +394,7 @@ main {
   width: 100%;
   min-height: 610px;
 
-  background-image: url("img/Banner fundamentos.jpg");
+  background-image: url("./Img/Banner\ fundamentos.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
