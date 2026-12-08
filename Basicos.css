@@ -992,3 +992,315 @@ body {
 
   color: #ffffff;
 }
+
+
+/* =========================================
+   21. RESPONSIVIDADE PARA TABLETS
+   TABLETS: 601px ATÉ 1024px
+========================================= */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    body {
+        padding: 0 4%;
+    }
+
+    /* CABEÇALHO */
+
+    .page-intro {
+        grid-template-columns: 110px minmax(0, 1fr) 50px;
+        grid-template-areas:
+            "logo menu perfil"
+            "intro intro note";
+
+        column-gap: 20px;
+        row-gap: 45px;
+
+        padding-top: 30px;
+        padding-bottom: 50px;
+    }
+
+    .logo img {
+        width: 95px;
+    }
+
+    /* MENU */
+
+    .menu {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+
+        gap: 20px;
+        padding-left: 0;
+    }
+
+    .menu a {
+        font-size: clamp(16px, 2vw, 20px);
+    }
+
+    /* PERFIL */
+
+    .perfil svg {
+        width: 45px;
+        height: auto;
+    }
+
+    /* INTRODUÇÃO */
+
+    .intro-text h1 {
+        font-size: clamp(40px, 5vw, 54px);
+        margin-bottom: 25px;
+    }
+
+    .intro-text p {
+        font-size: 17px;
+        max-width: 100%;
+    }
+
+    /* CARD AZUL */
+
+    .intro-note {
+        min-height: 260px;
+        padding: 30px;
+        border-radius: 23px;
+    }
+
+    .intro-note h2 {
+        font-size: 27px;
+        margin-bottom: 18px;
+    }
+
+    .intro-note p {
+        font-size: 16px;
+    }
+
+    /* TÓPICOS */
+
+    .topics-intro {
+        padding-bottom: 45px;
+    }
+
+    .topics-divider {
+        width: 92%;
+        margin-bottom: 40px;
+    }
+
+    .topics-intro h2 {
+        font-size: clamp(32px, 4vw, 44px);
+        margin-bottom: 35px;
+    }
+
+    .topics-intro p {
+        font-size: 18px;
+    }
+
+    /* ACCORDION */
+
+    #topics {
+        gap: 18px;
+    }
+
+    .accordion {
+        border-radius: 20px;
+    }
+
+    .accordion-header {
+        padding: 22px 24px;
+        gap: 18px;
+    }
+
+    .accordion-header h3 {
+        font-size: 21px;
+    }
+
+    .accordion-header p {
+        font-size: 15px;
+    }
+
+    .accordion-icon {
+        width: 48px;
+        height: 48px;
+        flex-basis: 48px;
+    }
+
+    /* CONTEÚDO DOS TÓPICOS */
+
+    .accordion-content {
+        grid-template-columns: minmax(0, 1fr) 230px;
+        gap: 22px;
+    }
+
+    .accordion.active .accordion-content {
+        padding: 24px;
+    }
+
+    .content-main h4 {
+        font-size: 22px;
+    }
+
+    .content-main p {
+        font-size: 16px;
+    }
+
+    .content-main li {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    /* LEMBRETE */
+
+    .remember {
+        position: static;
+        padding: 22px;
+        border-radius: 18px;
+    }
+
+    .remember h4 {
+        font-size: 19px;
+    }
+
+    .remember p {
+        font-size: 16px;
+    }
+
+    /* EXEMPLO */
+
+    .example {
+        padding: 22px;
+    }
+
+    .example h4 {
+        font-size: 19px;
+    }
+
+    .example p {
+        font-size: 16px;
+    }
+
+    /* VÍDEO */
+
+    #video {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    #video video {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* RODAPÉ */
+
+    .site-footer {
+        width: 100vw;
+        padding: 55px 5% 20px;
+        margin-top: 75px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+        min-height: 150px;
+    }
+
+    .footer-brand img {
+        width: 220px;
+    }
+
+    .footer-navigation h3,
+    .footer-contact h3 {
+        font-size: 22px;
+    }
+
+    .footer-navigation a {
+        font-size: 17px;
+    }
+
+    .contact-item {
+        gap: 15px;
+    }
+
+    .contact-item svg {
+        width: 30px;
+        height: 30px;
+    }
+
+    .contact-item span,
+    .contact-item a {
+        font-size: 16px;
+        overflow-wrap: anywhere;
+    }
+
+    .footer-social {
+        gap: 22px;
+    }
+
+    .footer-social svg {
+        width: 34px;
+        height: 34px;
+    }
+
+    .footer-bottom p {
+        font-size: 15px;
+    }
+}
+
+/* TABLETS EM MODO RETRATO */
+
+@media (min-width: 601px) and (max-width: 760px) {
+
+    .page-intro {
+        grid-template-columns: 1fr auto;
+        grid-template-areas:
+            "logo perfil"
+            "menu menu"
+            "intro intro"
+            "note note";
+
+        row-gap: 30px;
+    }
+
+    .menu {
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .intro-text h1 {
+        font-size: 42px;
+    }
+
+    .intro-note {
+        min-height: auto;
+    }
+
+    .accordion-content {
+        grid-template-columns: 1fr;
+    }
+
+    .remember {
+        position: static;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+        min-height: 120px;
+    }
+
+    .footer-navigation,
+    .footer-contact {
+        width: 100%;
+    }
+}

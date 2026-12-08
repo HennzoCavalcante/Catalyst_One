@@ -937,3 +937,536 @@ body {
 
   color: #ffffff;
 }
+
+
+/* =========================================
+   RESPONSIVIDADE PARA TABLETS
+   601px ATÉ 1024px
+========================================= */
+
+
+/* =========================================
+   TABLETS - MODO PAISAGEM
+   769px ATÉ 1024px
+========================================= */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    /* GERAL */
+
+    body {
+        padding: 0 4%;
+    }
+
+    /* CABEÇALHO */
+
+    .page-intro {
+        grid-template-columns: 110px minmax(0, 1fr) 55px;
+
+        grid-template-areas:
+            "logo menu perfil"
+            "intro intro note";
+
+        column-gap: 20px;
+        row-gap: 45px;
+
+        padding-top: 30px;
+        padding-bottom: 55px;
+    }
+
+    .logo img {
+        width: 85px;
+    }
+
+    /* MENU */
+
+    .menu {
+        justify-content: center;
+        gap: clamp(18px, 3vw, 35px);
+        padding-left: 0;
+    }
+
+    .menu a {
+        font-size: clamp(16px, 2vw, 21px);
+    }
+
+    /* PERFIL */
+
+    .perfil svg {
+        width: 48px;
+    }
+
+    /* HERO DO QUIZ */
+
+    .quiz-hero {
+        width: 92%;
+        max-width: 100%;
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+
+        margin-bottom: 75px;
+    }
+
+    .quiz-hero-left h1 {
+        font-size: clamp(38px, 4.2vw, 48px);
+    }
+
+    .quiz-description {
+        font-size: 17px;
+        line-height: 1.6;
+    }
+
+    .quiz-hero-card {
+        min-height: 250px;
+        padding: 28px 24px;
+        border-radius: 22px;
+    }
+
+    .quiz-hero-card h2 {
+        font-size: 24px;
+    }
+
+    .quiz-hero-card p {
+        font-size: 15px;
+    }
+
+    .quiz-tags {
+        gap: 8px;
+    }
+
+    .quiz-tags span {
+        font-size: 12px;
+        padding: 10px 12px;
+    }
+
+    /* ÁREA DO QUIZ */
+
+    .quiz-section {
+        width: 92%;
+        max-width: 100%;
+        margin-bottom: 80px;
+    }
+
+    .quiz-container {
+        padding: 40px 38px;
+        border-radius: 24px;
+    }
+
+    /* TOPO */
+
+    .quiz-top {
+        gap: 15px;
+    }
+
+    .quiz-top span {
+        font-size: 14px;
+    }
+
+    /* PERGUNTAS */
+
+    .quiz-content h2 {
+        font-size: 28px;
+    }
+
+    .quiz-subtitle {
+        font-size: 15px;
+    }
+
+    /* ALTERNATIVAS */
+
+    .quiz-answer {
+        min-height: 65px;
+        padding: 16px 18px;
+        gap: 15px;
+        font-size: 15px;
+    }
+
+    .quiz-letter {
+        width: 36px;
+        height: 36px;
+        min-width: 36px;
+    }
+
+    /* FEEDBACK */
+
+    .quiz-feedback {
+        padding: 18px 20px;
+        font-size: 14px;
+    }
+
+    /* BOTÕES */
+
+    .quiz-next,
+    .quiz-restart {
+        padding: 14px 22px;
+        font-size: 14px;
+    }
+
+    /* RESULTADO */
+
+    .quiz-result h2 {
+        font-size: 32px;
+    }
+
+    .quiz-result p {
+        font-size: 16px;
+    }
+
+    .quiz-result-score {
+        font-size: 52px;
+    }
+
+    /* RODAPÉ */
+
+    .site-footer {
+        padding: 55px 5% 20px;
+        margin-top: 80px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 0.8fr 1.2fr;
+        gap: 25px;
+    }
+
+    .footer-brand {
+        min-height: 220px;
+    }
+
+    .footer-brand img {
+        width: 220px;
+    }
+
+    .footer-navigation h3,
+    .footer-contact h3 {
+        font-size: 21px;
+        margin-bottom: 20px;
+    }
+
+    .footer-navigation a {
+        font-size: 16px;
+    }
+
+    .footer-navigation li {
+        margin-bottom: 12px;
+    }
+
+    .contact-item {
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .contact-item svg {
+        width: 30px;
+        height: 30px;
+    }
+
+    .contact-item span,
+    .contact-item a {
+        font-size: 15px;
+        overflow-wrap: anywhere;
+    }
+
+    .footer-social {
+        gap: 22px;
+    }
+
+    .footer-social svg {
+        width: 34px;
+        height: 34px;
+    }
+
+    .footer-bottom p {
+        font-size: 15px;
+    }
+}
+
+
+/* =========================================
+   TABLETS - MODO RETRATO
+   601px ATÉ 768px
+========================================= */
+
+@media (min-width: 601px) and (max-width: 768px) {
+
+    /* GERAL */
+
+    body {
+        padding: 0 4%;
+    }
+
+    /* CABEÇALHO */
+
+    .page-intro {
+        grid-template-columns: 1fr auto;
+
+        grid-template-areas:
+            "logo perfil"
+            "menu menu";
+
+        column-gap: 20px;
+        row-gap: 30px;
+
+        padding-top: 28px;
+        padding-bottom: 45px;
+    }
+
+    .logo img {
+        width: 85px;
+    }
+
+    /* MENU */
+
+    .menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 25px;
+        padding-left: 0;
+    }
+
+    .menu a {
+        font-size: 19px;
+    }
+
+    /* PERFIL */
+
+    .perfil svg {
+        width: 48px;
+    }
+
+    /* HERO */
+
+    .quiz-hero {
+        width: 92%;
+        grid-template-columns: 1fr;
+        gap: 28px;
+
+        margin-bottom: 55px;
+    }
+
+    .quiz-hero-left {
+        max-width: 100%;
+    }
+
+    .quiz-hero-left h1 {
+        font-size: clamp(38px, 6vw, 46px);
+        margin-bottom: 18px;
+    }
+
+    .quiz-description {
+        max-width: 100%;
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+    .quiz-hero-card {
+        min-height: auto;
+        padding: 30px;
+        border-radius: 22px;
+    }
+
+    .quiz-hero-card h2 {
+        font-size: 25px;
+    }
+
+    .quiz-hero-card p {
+        font-size: 16px;
+    }
+
+    .quiz-tags {
+        gap: 10px;
+    }
+
+    .quiz-tags span {
+        font-size: 13px;
+    }
+
+    /* ÁREA DO QUIZ */
+
+    .quiz-section {
+        width: 92%;
+        margin-bottom: 65px;
+    }
+
+    .quiz-container {
+        padding: 35px 28px;
+        border-radius: 23px;
+    }
+
+    /* TOPO */
+
+    .quiz-top {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .quiz-top span {
+        font-size: 13px;
+    }
+
+    /* PROGRESSO */
+
+    .quiz-progress {
+        height: 8px;
+        margin-bottom: 30px;
+    }
+
+    /* PERGUNTAS */
+
+    .quiz-content h2 {
+        font-size: 25px;
+        line-height: 1.4;
+    }
+
+    .quiz-subtitle {
+        font-size: 15px;
+        line-height: 1.5;
+        margin-bottom: 25px;
+    }
+
+    /* ALTERNATIVAS */
+
+    .quiz-answers {
+        gap: 12px;
+    }
+
+    .quiz-answer {
+        min-height: 65px;
+        padding: 15px 16px;
+        gap: 13px;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .quiz-letter {
+        width: 35px;
+        height: 35px;
+        min-width: 35px;
+    }
+
+    .quiz-mark {
+        font-size: 18px;
+    }
+
+    /* FEEDBACK */
+
+    #quiz-feedback {
+        margin-top: 20px;
+    }
+
+    .quiz-feedback {
+        padding: 17px 19px;
+        font-size: 14px;
+    }
+
+    /* PARTE INFERIOR */
+
+    .quiz-bottom {
+        flex-direction: row;
+        align-items: center;
+        gap: 15px;
+        margin-top: 28px;
+    }
+
+    .quiz-hint {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .quiz-next {
+        width: auto;
+        min-width: 145px;
+        padding: 14px 18px;
+        font-size: 14px;
+    }
+
+    /* RESULTADO */
+
+    .quiz-result {
+        padding: 25px 5px;
+    }
+
+    .quiz-result h2 {
+        font-size: 30px;
+    }
+
+    .quiz-result p {
+        font-size: 16px;
+    }
+
+    .quiz-result-score {
+        font-size: 50px;
+    }
+
+    .quiz-restart {
+        padding: 14px 22px;
+    }
+
+    /* RODAPÉ */
+
+    .site-footer {
+        padding: 45px 6% 20px;
+        margin-top: 65px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 25px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+        min-height: 130px;
+    }
+
+    .footer-brand img {
+        width: 210px;
+    }
+
+    .footer-navigation h3,
+    .footer-contact h3 {
+        font-size: 21px;
+        margin-bottom: 18px;
+    }
+
+    .footer-navigation a {
+        font-size: 16px;
+    }
+
+    .footer-navigation li {
+        margin-bottom: 12px;
+    }
+
+    .contact-item {
+        gap: 12px;
+        margin-bottom: 18px;
+    }
+
+    .contact-item svg {
+        width: 28px;
+        height: 28px;
+    }
+
+    .contact-item span,
+    .contact-item a {
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+
+    .footer-social {
+        gap: 20px;
+    }
+
+    .footer-social svg {
+        width: 32px;
+        height: 32px;
+    }
+
+    .footer-bottom {
+        margin-top: 30px;
+    }
+
+    .footer-bottom p {
+        font-size: 14px;
+    }
+}

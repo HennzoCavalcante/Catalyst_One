@@ -1401,3 +1401,970 @@ body {
         margin-top: 65px;
     }
 }
+
+
+
+/* =========================================
+   08. RESPONSIVIDADE
+========================================= */
+
+/* NOTEBOOKS E TABLETS GRANDES */
+@media (min-width: 1001px) and (max-width: 1400px) {
+
+    .page-intro {
+        width: 94%;
+        grid-template-columns: 110px minmax(0, 1fr) 45px;
+        grid-template-areas: "logo menu perfil";
+        column-gap: 20px;
+        row-gap: 30px;
+        padding: 25px 0 40px;
+    }
+
+    .logo img {
+        width: 100px;
+    }
+
+    .menu {
+        gap: clamp(20px, 3vw, 45px);
+        padding-left: 0;
+    }
+
+    .menu a {
+        font-size: clamp(15px, 1.4vw, 19px);
+    }
+
+    .perfil svg {
+        width: 38px;
+    }
+
+    .community-help {
+        padding: 10px 0 50px;
+    }
+
+    .help-container {
+        width: 92%;
+        max-width: 1250px;
+        min-height: auto;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+        gap: 22px;
+        padding: 28px 24px;
+    }
+
+    .help-form-card {
+        min-height: auto;
+        padding: 30px 25px;
+    }
+
+    .help-form-heading {
+        gap: 13px;
+        margin-bottom: 25px;
+    }
+
+    .help-heading-icon {
+        width: 58px;
+        height: 58px;
+    }
+
+    .help-heading-icon .icon-pessoa {
+        width: 32px;
+        height: 32px;
+    }
+
+    .help-form-heading h2 {
+        font-size: 21px;
+    }
+
+    .help-form-heading p {
+        font-size: 13px;
+    }
+
+    .form-row {
+        gap: 12px;
+        margin-bottom: 15px;
+    }
+
+    .form-group {
+        margin-bottom: 16px;
+    }
+
+    .form-group input,
+    .form-group select {
+        height: 47px;
+        font-size: 14px;
+    }
+
+    .form-group textarea {
+        height: 145px;
+        font-size: 14px;
+    }
+
+    .faq-title {
+        font-size: 29px;
+        margin-bottom: 25px;
+    }
+
+    .faq-question {
+        min-height: 70px;
+        padding: 14px 16px;
+        font-size: 13px;
+    }
+
+    .faq-arrow {
+        width: 36px;
+        height: 36px;
+    }
+
+    .comments-container {
+        width: 92%;
+    }
+
+    .comments-heading h2 {
+        font-size: 30px;
+    }
+
+    .comments-grid {
+        gap: 22px;
+    }
+
+    .comment-card {
+        padding: 20px;
+    }
+
+    .comment-text {
+        font-size: 13px;
+    }
+
+    .site-footer {
+        margin-top: 80px;
+        padding: 55px 6% 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 0.8fr 1.2fr;
+        gap: 30px;
+    }
+
+    .footer-brand img {
+        width: 220px;
+    }
+
+    .footer-navigation h3,
+    .footer-contact h3 {
+        font-size: 22px;
+    }
+
+    .footer-navigation a {
+        font-size: 16px;
+    }
+
+    .contact-item {
+        gap: 15px;
+    }
+
+    .contact-item span,
+    .contact-item a {
+        font-size: 15px;
+    }
+
+    .footer-social {
+        gap: 20px;
+    }
+
+    .footer-social svg {
+        width: 34px;
+        height: 34px;
+    }
+
+    .footer-bottom p {
+        font-size: 15px;
+    }
+}
+
+
+/* TABLETS E TELAS MÉDIAS */
+@media (max-width: 1000px) {
+
+    .page-intro {
+        width: 94%;
+        grid-template-columns: 110px minmax(0, 1fr) 45px;
+        grid-template-areas: "logo menu perfil";
+        column-gap: 15px;
+        row-gap: 25px;
+        padding-top: 25px;
+        padding-bottom: 40px;
+    }
+
+    .logo img {
+        width: 95px;
+    }
+
+    .menu {
+        justify-content: center;
+        gap: clamp(12px, 2.5vw, 25px);
+        padding-left: 0;
+    }
+
+    .menu a {
+        font-size: clamp(14px, 1.8vw, 18px);
+    }
+
+    .perfil svg {
+        width: 38px;
+    }
+
+    .help-container {
+        width: 94%;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+        gap: 18px;
+        padding: 25px 20px;
+        min-height: auto;
+    }
+
+    .help-form-card {
+        min-height: auto;
+        padding: 28px 22px;
+    }
+
+    .help-form-heading {
+        gap: 10px;
+    }
+
+    .help-heading-icon {
+        width: 55px;
+        height: 55px;
+    }
+
+    .help-heading-icon .icon-pessoa {
+        width: 30px;
+        height: 30px;
+    }
+
+    .help-form-heading h2 {
+        font-size: 18px;
+    }
+
+    .help-form-heading p {
+        font-size: 12px;
+    }
+
+    .form-row {
+        gap: 10px;
+    }
+
+    .form-group input,
+    .form-group select {
+        height: 47px;
+        font-size: 13px;
+    }
+
+    .form-group textarea {
+        height: 150px;
+    }
+
+    .faq-title {
+        font-size: 27px;
+        margin-bottom: 25px;
+    }
+
+    .faq-question {
+        min-height: 70px;
+        padding: 13px;
+        font-size: 13px;
+    }
+
+    .faq-arrow {
+        width: 34px;
+        height: 34px;
+    }
+
+    .comments-container {
+        width: 94%;
+    }
+
+    .comments-grid {
+        gap: 20px;
+    }
+
+    .comment-card {
+        padding: 18px;
+    }
+
+    .comment-text {
+        margin-left: 55px;
+    }
+
+    .comment-like {
+        margin-left: 55px;
+    }
+
+    .footer-container {
+        gap: 25px;
+    }
+
+    .footer-brand img {
+        width: 200px;
+    }
+
+    .footer-navigation h3,
+    .footer-contact h3 {
+        font-size: 22px;
+    }
+
+    .footer-navigation a,
+    .contact-item span,
+    .contact-item a {
+        font-size: 15px;
+    }
+
+    .contact-item {
+        gap: 15px;
+    }
+
+    .contact-item svg {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+
+/* TABLETS VERTICAIS E CELULARES */
+@media (max-width: 750px) {
+
+    .page-intro {
+        width: 92%;
+        grid-template-columns: 1fr auto;
+        grid-template-areas:
+            "logo perfil"
+            "menu menu";
+        row-gap: 22px;
+        padding-top: 22px;
+        padding-bottom: 35px;
+    }
+
+    .logo img {
+        width: 95px;
+    }
+
+    .perfil svg {
+        width: 38px;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px 25px;
+        padding: 10px 0;
+    }
+
+    .menu a {
+        font-size: 15px;
+    }
+
+    .community-help {
+        padding: 5px 0 45px;
+    }
+
+    .help-container {
+        width: 92%;
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 25px 20px;
+        border-radius: 18px;
+    }
+
+    .help-form-card {
+        padding: 28px 24px;
+    }
+
+    .help-form-heading {
+        gap: 13px;
+    }
+
+    .help-heading-icon {
+        width: 55px;
+        height: 55px;
+    }
+
+    .help-form-heading h2 {
+        font-size: 19px;
+    }
+
+    .help-form-heading p {
+        font-size: 13px;
+    }
+
+    .faq-area {
+        padding: 5px 0;
+    }
+
+    .faq-title {
+        font-size: 27px;
+        margin-bottom: 22px;
+    }
+
+    .faq-question {
+        min-height: 72px;
+        font-size: 14px;
+        padding: 15px;
+    }
+
+    .faq-answer p {
+        font-size: 13px;
+    }
+
+    .community-comments {
+        padding: 45px 0 55px;
+    }
+
+    .community-comments::before {
+        top: 58%;
+        height: 120px;
+    }
+
+    .comments-container {
+        width: 92%;
+    }
+
+    .comments-heading {
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+
+    .comments-heading svg {
+        width: 50px;
+        height: 50px;
+    }
+
+    .comments-heading h2 {
+        font-size: 25px;
+    }
+
+    .comments-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .comment-card {
+        min-height: 165px;
+        padding: 20px;
+    }
+
+    .comment-text {
+        margin: 18px 0 15px 58px;
+    }
+
+    .comment-like {
+        margin-left: 58px;
+    }
+
+    .site-footer {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 65px;
+        padding: 45px 6% 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 25px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+        min-height: auto;
+    }
+
+    .footer-brand img {
+        width: 190px;
+    }
+
+    .footer-navigation h3,
+    .footer-contact h3 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .footer-navigation a,
+    .contact-item span,
+    .contact-item a {
+        font-size: 14px;
+    }
+
+    .contact-item {
+        gap: 12px;
+        margin-bottom: 18px;
+    }
+
+    .contact-item svg {
+        width: 27px;
+        height: 27px;
+    }
+
+    .footer-social {
+        gap: 20px;
+    }
+
+    .footer-social svg {
+        width: 32px;
+        height: 32px;
+    }
+
+    .footer-bottom {
+        margin-top: 30px;
+    }
+
+    .footer-bottom p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+}
+
+
+/* CELULARES */
+@media (max-width: 550px) {
+
+    .page-intro {
+        width: 92%;
+        padding-top: 18px;
+        padding-bottom: 28px;
+        row-gap: 18px;
+    }
+
+    .logo img {
+        width: 85px;
+    }
+
+    .perfil svg {
+        width: 34px;
+    }
+
+    .menu {
+        gap: 12px 18px;
+    }
+
+    .menu a {
+        font-size: 13px;
+    }
+
+    .help-container {
+        width: 94%;
+        padding: 17px 13px;
+        gap: 22px;
+        border-radius: 15px;
+    }
+
+    .help-form-card {
+        padding: 23px 16px;
+        border-radius: 13px;
+    }
+
+    .help-form-heading {
+        align-items: flex-start;
+        gap: 10px;
+        margin-bottom: 25px;
+    }
+
+    .help-heading-icon {
+        width: 45px;
+        height: 45px;
+    }
+
+    .help-heading-icon .icon-pessoa {
+        width: 25px;
+        height: 25px;
+    }
+
+    .help-form-heading h2 {
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+
+    .help-form-heading p {
+        font-size: 11px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+        margin-bottom: 0;
+    }
+
+    .form-group {
+        margin-bottom: 16px;
+        gap: 7px;
+    }
+
+    .form-group label {
+        font-size: 11px;
+    }
+
+    .form-group input,
+    .form-group select {
+        height: 46px;
+        padding: 11px;
+        font-size: 13px;
+    }
+
+    .form-group textarea {
+        height: 135px;
+        padding: 11px;
+        font-size: 13px;
+    }
+
+    .community-submit {
+        min-height: 48px;
+        font-size: 14px;
+    }
+
+    .faq-title {
+        font-size: 23px;
+        margin-bottom: 20px;
+    }
+
+    .faq-item {
+        border-radius: 12px;
+        margin-bottom: 10px;
+    }
+
+    .faq-question {
+        min-height: 65px;
+        padding: 12px;
+        gap: 10px;
+        font-size: 12px;
+    }
+
+    .faq-arrow {
+        width: 32px;
+        height: 32px;
+    }
+
+    .faq-arrow svg {
+        width: 17px;
+        height: 17px;
+    }
+
+    .faq-answer p {
+        padding: 0 13px 15px;
+        font-size: 12px;
+    }
+
+    .community-comments {
+        padding: 35px 0 45px;
+    }
+
+    .community-comments::before {
+        top: 58%;
+        height: 100px;
+    }
+
+    .comments-heading {
+        gap: 10px;
+        margin-bottom: 25px;
+    }
+
+    .comments-heading svg {
+        width: 40px;
+        height: 40px;
+    }
+
+    .comments-heading h2 {
+        font-size: 20px;
+    }
+
+    .comment-card {
+        min-height: auto;
+        padding: 17px 14px;
+    }
+
+    .comment-avatar {
+        width: 38px;
+        height: 38px;
+        font-size: 12px;
+    }
+
+    .comment-user {
+        gap: 9px;
+    }
+
+    .comment-user h3 {
+        font-size: 13px;
+    }
+
+    .comment-user p {
+        font-size: 10px;
+    }
+
+    .comment-date {
+        font-size: 9px;
+    }
+
+    .comment-text {
+        margin: 17px 0 14px;
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .comment-like {
+        margin-left: 0;
+        font-size: 12px;
+    }
+
+    .comment-like svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .site-footer {
+        margin-top: 50px;
+        padding: 38px 7% 18px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-brand img {
+        width: 165px;
+    }
+
+    .footer-navigation h3,
+    .footer-contact h3 {
+        font-size: 19px;
+        margin-bottom: 17px;
+    }
+
+    .footer-navigation li {
+        margin-bottom: 12px;
+    }
+
+    .footer-navigation a,
+    .contact-item span,
+    .contact-item a {
+        font-size: 13px;
+    }
+
+    .contact-item {
+        gap: 13px;
+        margin-bottom: 17px;
+    }
+
+    .contact-item svg {
+        width: 25px;
+        height: 25px;
+    }
+
+    .footer-social {
+        gap: 22px;
+    }
+
+    .footer-social svg {
+        width: 30px;
+        height: 30px;
+    }
+
+    .footer-bottom {
+        margin-top: 25px;
+        padding-top: 15px;
+    }
+
+    .footer-bottom p {
+        font-size: 11px;
+    }
+}
+
+
+/* CELULARES MENORES — MOTO G55 E SIMILARES */
+@media (max-width: 400px) {
+
+    .page-intro {
+        width: 94%;
+    }
+
+    .logo img {
+        width: 78px;
+    }
+
+    .perfil svg {
+        width: 31px;
+    }
+
+    .menu {
+        gap: 11px 14px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+    .help-container {
+        width: 95%;
+        padding: 14px 10px;
+    }
+
+    .help-form-card {
+        padding: 20px 13px;
+    }
+
+    .help-form-heading {
+        gap: 8px;
+    }
+
+    .help-heading-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .help-heading-icon .icon-pessoa {
+        width: 22px;
+        height: 22px;
+    }
+
+    .help-form-heading h2 {
+        font-size: 15px;
+    }
+
+    .help-form-heading p {
+        font-size: 10px;
+    }
+
+    .form-group input,
+    .form-group select {
+        font-size: 12px;
+    }
+
+    .faq-title {
+        font-size: 21px;
+    }
+
+    .faq-question {
+        font-size: 11px;
+        padding: 11px;
+    }
+
+    .faq-arrow {
+        width: 29px;
+        height: 29px;
+    }
+
+    .comments-heading h2 {
+        font-size: 18px;
+    }
+
+    .comment-header {
+        gap: 6px;
+    }
+
+    .comment-user {
+        gap: 7px;
+    }
+
+    .comment-date {
+        font-size: 8px;
+    }
+
+    .footer-brand img {
+        width: 150px;
+    }
+}
+
+
+/* CELULARES MUITO ESTREITOS */
+@media (max-width: 350px) {
+
+    .menu {
+        gap: 10px;
+    }
+
+    .menu a {
+        font-size: 11px;
+    }
+
+    .help-form-heading h2 {
+        font-size: 14px;
+    }
+
+    .help-form-heading p {
+        font-size: 9px;
+    }
+
+    .faq-question {
+        font-size: 10px;
+    }
+
+    .comment-user h3 {
+        font-size: 12px;
+    }
+
+    .comment-date {
+        font-size: 7px;
+    }
+}
+
+
+/* ACESSIBILIDADE E AJUSTES GERAIS */
+
+@media (max-width: 750px) {
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        max-width: 100%;
+    }
+
+    .help-form-card,
+    .faq-area,
+    .comment-card,
+    .footer-container > * {
+        min-width: 0;
+    }
+
+    .footer-contact,
+    .footer-navigation {
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (max-height: 850px) and (min-width: 1001px) {
+
+    .page-intro {
+        padding-top: 20px;
+        padding-bottom: 30px;
+    }
+
+    .community-help {
+        padding-top: 5px;
+    }
+
+    .help-container {
+        min-height: auto;
+        padding-top: 24px;
+        padding-bottom: 24px;
+    }
+
+    .help-form-card {
+        min-height: auto;
+        padding-top: 25px;
+        padding-bottom: 25px;
+    }
+
+    .site-footer {
+        margin-top: 65px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
